@@ -1,0 +1,117 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+}
+
+a {
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+}
+
+
+.outline-button {
+    padding: 8px 20px;
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.filled-button {
+    padding: 8px 20px;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.nav-brand {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.nav-links li {
+    display: inline-block;
+    padding: 0 15px;
+}
+
+
+.navbar-one, .navbar-two, .navbar-three, .navbar-four {
+    display: table;
+    width: 100%;
+    padding: 15px 0;
+    background-color: white;
+    border-bottom: 1px solid #e7e7e7;
+    margin-bottom: 20px;
+    table-layout: fixed;
+}
+
+
+.navbar-one-left, .navbar-one-center, .navbar-one-right {
+    display: table-cell;
+    vertical-align: middle;
+}
+.navbar-one-left {
+    text-align: left; padding-left: 30px; }
+.navbar-one-center {
+    text-align: center; }
+.navbar-one-right {
+    text-align: right; padding-right: 30px; }
+
+
+
+.navbar-two-left, .navbar-two-center, .navbar-two-right {
+    display: table-cell;
+    vertical-align: middle;
+}
+.navbar-two-left {
+    text-align: left; padding-left: 30px; }
+.navbar-two-center {
+    text-align: center; }
+.navbar-two-right {
+    text-align: right; padding-right: 30px; }
+
+
+.navbar-three-left, .navbar-three-right {
+    display: table-cell;
+    vertical-align: middle;
+    width: 50%;
+}
+.navbar-three-left {
+    text-align: left; padding-left: 30px; }
+.navbar-three-right {
+    text-align: right; padding-right: 30px; }
+
+
+.navbar-three-left .nav-brand, .navbar-three-left .nav-links {
+    display: inline-block;
+    vertical-align: middle;
+}
+.navbar-three-right .nav-links, .navbar-three-right .filled-button {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.navbar-four-left, .navbar-four-center, .navbar-four-right {
+    display: table-cell;
+    vertical-align: middle;
+}
+.navbar-four-left {
+    text-align: left; padding-left: 30px; }
+.navbar-four-center {
+    text-align: center; }
+.navbar-four-right {
+    text-align: right; padding-right: 30px; }

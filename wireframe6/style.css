@@ -1,0 +1,151 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+}
+
+
+.footer-one {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  padding-left: 10%;
+  padding-right: 10%;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.footer-column-brand {
+  display: inline-block;
+  width: 28%;
+  vertical-align: top;
+}
+
+.brand-heading {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.footer-column-links {
+  display: inline-block;
+  width: 17%;
+  vertical-align: top;
+  margin-left: 1%;
+  width: 14%;
+}
+
+.links-heading {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.footer-text {
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #6c757d;
+}
+
+/* --- Footer Section Two --- */
+.footer-two {
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.nav-container {
+  margin-bottom: 40px;
+}
+
+.nav-link {
+  display: inline-block;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.nav-brand {
+  display: inline-block;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.divider-line {
+  border-bottom: 1px solid #dee2e6;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 40px;
+}
+
+.social-icons-container {
+  margin-bottom: 40px;
+}
+
+.social-icon {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #adb5bd;
+  border-radius: 50%;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.footer-copyright {
+  color: #6c757d;
+  margin: 0;
+}
+
+
+.footer-three {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+.footer-main-column {
+  display: inline-block;
+  width: 40%;
+  padding-right: 5%;
+  vertical-align: top;
+}
+
+.footer-brand-heading {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.footer-subheading {
+  color: #6c757d;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.footer-title {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.footer-description {
+  margin: 0;
+  color: #6c757d;
+  line-height: 1.5;
+}
+
+.footer-links-column {
+  display: inline-block;
+  width: 28%;
+  vertical-align: top;
+  border-left: 1px solid #dee2e6;
+  padding-left: 2%;
+}
+
+.links-sub-column {
+  display: inline-block;
+  width: 48%;
+  vertical-align: top;
+}
+
+.footer-bottom-text {
+  margin-top: 60px;
+  color: #6c757d;
+}
